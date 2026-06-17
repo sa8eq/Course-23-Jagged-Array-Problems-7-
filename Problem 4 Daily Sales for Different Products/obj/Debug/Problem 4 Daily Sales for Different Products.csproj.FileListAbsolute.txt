@@ -1,0 +1,7 @@
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 4 Daily Sales for Different Products\bin\Debug\Problem 4 Daily Sales for Different Products.exe.config
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 4 Daily Sales for Different Products\bin\Debug\Problem 4 Daily Sales for Different Products.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 4 Daily Sales for Different Products\bin\Debug\Problem 4 Daily Sales for Different Products.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 4 Daily Sales for Different Products\obj\Debug\Problem 4 Daily Sales for Different Products.csproj.AssemblyReference.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 4 Daily Sales for Different Products\obj\Debug\Problem 4 Daily Sales for Different Products.csproj.CoreCompileInputs.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 4 Daily Sales for Different Products\obj\Debug\Problem 4 Daily Sales for Different Products.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 4 Daily Sales for Different Products\obj\Debug\Problem 4 Daily Sales for Different Products.pdb

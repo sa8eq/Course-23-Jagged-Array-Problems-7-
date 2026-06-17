@@ -1,0 +1,7 @@
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 6 Survey Responses\bin\Debug\Problem 6 Survey Responses.exe.config
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 6 Survey Responses\bin\Debug\Problem 6 Survey Responses.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 6 Survey Responses\bin\Debug\Problem 6 Survey Responses.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 6 Survey Responses\obj\Debug\Problem 6 Survey Responses.csproj.AssemblyReference.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 6 Survey Responses\obj\Debug\Problem 6 Survey Responses.csproj.CoreCompileInputs.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 6 Survey Responses\obj\Debug\Problem 6 Survey Responses.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 6 Survey Responses\obj\Debug\Problem 6 Survey Responses.pdb

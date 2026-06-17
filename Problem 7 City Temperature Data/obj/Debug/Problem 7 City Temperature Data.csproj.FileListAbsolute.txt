@@ -1,0 +1,7 @@
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 7 City Temperature Data\bin\Debug\Problem 7 City Temperature Data.exe.config
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 7 City Temperature Data\bin\Debug\Problem 7 City Temperature Data.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 7 City Temperature Data\bin\Debug\Problem 7 City Temperature Data.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 7 City Temperature Data\obj\Debug\Problem 7 City Temperature Data.csproj.AssemblyReference.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 7 City Temperature Data\obj\Debug\Problem 7 City Temperature Data.csproj.CoreCompileInputs.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 7 City Temperature Data\obj\Debug\Problem 7 City Temperature Data.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 7 City Temperature Data\obj\Debug\Problem 7 City Temperature Data.pdb

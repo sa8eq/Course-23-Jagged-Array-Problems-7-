@@ -1,0 +1,7 @@
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 3 Dynamic Seating Arrangement in a Classroom\bin\Debug\Problem 3 Dynamic Seating Arrangement in a Classroom.exe.config
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 3 Dynamic Seating Arrangement in a Classroom\bin\Debug\Problem 3 Dynamic Seating Arrangement in a Classroom.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 3 Dynamic Seating Arrangement in a Classroom\bin\Debug\Problem 3 Dynamic Seating Arrangement in a Classroom.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 3 Dynamic Seating Arrangement in a Classroom\obj\Debug\Problem 3 Dynamic Seating Arrangement in a Classroom.csproj.AssemblyReference.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 3 Dynamic Seating Arrangement in a Classroom\obj\Debug\Problem 3 Dynamic Seating Arrangement in a Classroom.csproj.CoreCompileInputs.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 3 Dynamic Seating Arrangement in a Classroom\obj\Debug\Problem 3 Dynamic Seating Arrangement in a Classroom.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 3 Dynamic Seating Arrangement in a Classroom\obj\Debug\Problem 3 Dynamic Seating Arrangement in a Classroom.pdb

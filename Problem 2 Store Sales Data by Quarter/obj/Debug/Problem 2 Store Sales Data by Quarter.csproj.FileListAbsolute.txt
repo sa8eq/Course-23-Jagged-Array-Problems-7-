@@ -1,0 +1,7 @@
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 2 Store Sales Data by Quarter\bin\Debug\Problem 2 Store Sales Data by Quarter.exe.config
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 2 Store Sales Data by Quarter\bin\Debug\Problem 2 Store Sales Data by Quarter.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 2 Store Sales Data by Quarter\bin\Debug\Problem 2 Store Sales Data by Quarter.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 2 Store Sales Data by Quarter\obj\Debug\Problem 2 Store Sales Data by Quarter.csproj.AssemblyReference.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 2 Store Sales Data by Quarter\obj\Debug\Problem 2 Store Sales Data by Quarter.csproj.CoreCompileInputs.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 2 Store Sales Data by Quarter\obj\Debug\Problem 2 Store Sales Data by Quarter.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 2 Store Sales Data by Quarter\obj\Debug\Problem 2 Store Sales Data by Quarter.pdb

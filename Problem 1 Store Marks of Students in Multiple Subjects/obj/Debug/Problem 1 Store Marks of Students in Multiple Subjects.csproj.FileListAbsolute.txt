@@ -1,0 +1,7 @@
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 1 Store Marks of Students in Multiple Subjects\bin\Debug\Problem 1 Store Marks of Students in Multiple Subjects.exe.config
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 1 Store Marks of Students in Multiple Subjects\bin\Debug\Problem 1 Store Marks of Students in Multiple Subjects.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 1 Store Marks of Students in Multiple Subjects\bin\Debug\Problem 1 Store Marks of Students in Multiple Subjects.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 1 Store Marks of Students in Multiple Subjects\obj\Debug\Problem 1 Store Marks of Students in Multiple Subjects.csproj.AssemblyReference.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 1 Store Marks of Students in Multiple Subjects\obj\Debug\Problem 1 Store Marks of Students in Multiple Subjects.csproj.CoreCompileInputs.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 1 Store Marks of Students in Multiple Subjects\obj\Debug\Problem 1 Store Marks of Students in Multiple Subjects.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Jagged Array Problems (7)\Problem 1 Store Marks of Students in Multiple Subjects\obj\Debug\Problem 1 Store Marks of Students in Multiple Subjects.pdb
